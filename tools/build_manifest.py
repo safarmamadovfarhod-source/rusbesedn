@@ -5,7 +5,8 @@
 import hashlib, json, pathlib, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 SKIP_DIRS = {"tests", "tools", "node_modules", ".git", "docs", "audit-experiments"}
-SKIP_FILES = {"sw.template.js", "README.md", "sw.js"}
+SKIP_FILES = {"sw.template.js", "README.md", "sw.js",
+              "PTSans-Regular.woff", "PTSans-Bold.woff"}  # шрифты PT Sans в стилях пока не используются — в офлайн-кэш не берём
 def files():
     out = []
     for p in sorted(R.rglob("*")):

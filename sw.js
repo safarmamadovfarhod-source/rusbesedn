@@ -1,5 +1,5 @@
 /* Сервис-воркер: офлайн-режим. Версия и список файлов подставляются tools/build_manifest.py */
-const VERSION = "c23570936d";
+const VERSION = "cb0201e1ac";
 const CACHE = "rs-" + VERSION;
 const PRECACHE = [
  "./",
@@ -11,9 +11,7 @@ const PRECACHE = [
  "data/grammar.json",
  "data/i18n.json",
  "fonts/OFL.txt",
- "fonts/PTSans-Bold.woff",
  "fonts/PTSans-OFL.txt",
- "fonts/PTSans-Regular.woff",
  "fonts/RSSans-Bold.woff",
  "fonts/RSSans-Regular.woff",
  "icons/icon-192.png",
