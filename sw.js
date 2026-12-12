@@ -1,5 +1,5 @@
 /* Сервис-воркер: офлайн-режим. Версия и список файлов подставляются tools/build_manifest.py */
-const VERSION = "391ccf7f05";
+const VERSION = "cb0201e1ac";
 const CACHE = "rs-" + VERSION;
 const PRECACHE = [
  "./",
